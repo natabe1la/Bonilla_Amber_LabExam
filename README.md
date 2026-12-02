@@ -16,7 +16,7 @@ Lab exam project: Figma design implemented in PHP, HTML, CSS and JavaScript.
 ## Run locally
 1. Install XAMPP (or any PHP 7.4+ setup).
 2. Copy this folder into `htdocs`.
-3. Start Apache and open `http://localhost/Lastname_Firstname_LabExam/`.
+3. Start Apache and open `http://localhost/lab exam/`.
 
 Or with PHP's built-in server: `php -S localhost:8000` in this folder.
 
